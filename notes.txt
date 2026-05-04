@@ -1,0 +1,13 @@
+React Bootstrap
+Axios
+React-router-dom
+react-icons
+
+Pages=>
+1.Home
+2.Registration
+3.Login
+4.Product List
+5.Product Details View
+6.Cart List
+7.Order
